@@ -1,0 +1,14 @@
+{
+  "name": "skillbridge-mern",
+  "version": "1.0.0",
+  "description": "SkillBridge – AI-Powered Multi-College Skill Exchange and Learning Platform (MERN Stack)",
+  "scripts": {
+    "install:all": "npm install && npm --prefix backend install && npm --prefix frontend install",
+    "dev": "concurrently -n \"BACKEND,FRONTEND\" -c \"cyan,magenta\" \"npm --prefix backend run dev\" \"npm --prefix frontend run dev\"",
+    "start": "npm --prefix backend start",
+    "build": "npm --prefix frontend run build"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
